@@ -1,0 +1,10 @@
+{
+  "version": "26.1205.2140",
+  "apk": "https://raw.githubusercontent.com/apollowxb/ZzzSign/main/apk/ZzzSign-26.1205.2140.apk",
+  "apk_mirrors": [
+    "https://cdn.jsdelivr.net/gh/apollowxb/ZzzSign@main/apk/ZzzSign-26.1205.2140.apk"
+  ],
+  "size": 4716251,
+  "notes": "在线更新改为独立分发渠道；稳定性优化。",
+  "page": "https://github.com/apollowxb/ZzzSign"
+}
